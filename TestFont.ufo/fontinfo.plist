@@ -2,15 +2,21 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>ascender</key>
-    <integer>800</integer>
-    <key>descender</key>
-    <integer>-200</integer>
-    <key>familyName</key>
-    <string>TestFont</string>
-    <key>styleName</key>
-    <string>Regular</string>
-    <key>unitsPerEm</key>
-    <integer>1000</integer>
+	<key>ascender</key>
+	<integer>800</integer>
+	<key>descender</key>
+	<integer>-200</integer>
+	<key>familyName</key>
+	<string>TestFont</string>
+	<key>openTypeHeadCreated</key>
+	<string>2026/11/29 08:26:52</string>
+	<key>styleName</key>
+	<string>Regular</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>1</integer>
+	<key>versionMinor</key>
+	<integer>0</integer>
 </dict>
 </plist>
