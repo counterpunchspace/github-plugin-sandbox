@@ -2,9 +2,9 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-    <key>creator</key>
-    <string>space.counterpunch.test</string>
-    <key>formatVersion</key>
-    <integer>3</integer>
+	<key>creator</key>
+	<string>org.linebender.norad</string>
+	<key>formatVersion</key>
+	<integer>3</integer>
 </dict>
 </plist>
