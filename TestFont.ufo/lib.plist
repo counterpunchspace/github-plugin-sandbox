@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.counterpunch.tabs</key>
+	<dict>
+		<key>activeTabId</key>
+		<string>tab-1</string>
+		<key>tabs</key>
+		<array>
+			<dict>
+				<key>id</key>
+				<string>tab-1</string>
+				<key>layout</key>
+				<dict>
+					<key>lineHeightPercent</key>
+					<integer>100</integer>
+					<key>textAlign</key>
+					<string>left</string>
+					<key>viewport</key>
+					<dict>
+						<key>centerX</key>
+						<real>734.29</real>
+						<key>centerY</key>
+						<real>-88.35</real>
+						<key>panX</key>
+						<real>701.31</real>
+						<key>panY</key>
+						<real>333.25</real>
+						<key>pointSize</key>
+						<real>163.4</real>
+						<key>scale</key>
+						<real>0.217865</real>
+					</dict>
+				</dict>
+				<key>text</key>
+				<string></string>
+			</dict>
+		</array>
+		<key>version</key>
+		<integer>1</integer>
+	</dict>
+</dict>
+</plist>
